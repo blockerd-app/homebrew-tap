@@ -1,8 +1,8 @@
 cask "blockerd" do
-  version "1.0.0"
-  sha256 "2c4df519cb02062aa4c2dd568795beedbbc7fc192ae720e86c60012d3f96d6c5"
+  version "1.0.2"
+  sha256 "316ae6dcf6dceaf72fb97e588bd26a1854c057d1f71128694e7bc73766c0b14b"
 
-  url "https://downloads.blockerd.app/v#{version}/Blocker-macos-universal.dmg"
+  url "https://downloads.blockerd.app/v#{version}/BlockerD-macos-universal.dmg"
   name "BlockerD"
   desc "High-performance DNS ad, tracker, and AI threat blocker"
   homepage "https://blockerd.app"
