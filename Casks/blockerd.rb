@@ -11,10 +11,10 @@ cask "blockerd" do
 
   app "BlockerD.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/BlockerD.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/BlockerD.app"],
+        must_succeed: false
   end
 
   uninstall quit:      ["app.blockerd", "com.local.dnsfilter"],
