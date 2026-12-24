@@ -1,6 +1,6 @@
 cask "blockerd" do
-  version "0.1.0-beta.8"
-  sha256 "b6a8aeb3929f5aee0e4b450e5c0f9e0b9304919a661b09a477df232a122c2983"
+  version "0.1.0-beta.9"
+  sha256 "442e688c5eaa88456590781cf6397659c7dcad2db58c8cfef94454a3308bab65"
 
   url "https://downloads.blockerd.app/v#{version}/BlockerD-macos-universal.dmg"
   name "BlockerD"
