@@ -1,6 +1,6 @@
 cask "blockerd" do
   version "0.1.0-beta.10"
-  sha256 "17c3a507ee5fbce8f0f4792cc656fe7688034f679abd2119778063978f81761e"
+  sha256 "ddf755b2df63f7f0dd49e8f6134e87e2cac7c4a6b35d2fd2b4a97be0696146b5"
 
   url "https://downloads.blockerd.app/v#{version}/BlockerD-macos-universal.dmg"
   name "BlockerD"
@@ -17,18 +17,13 @@ cask "blockerd" do
         must_succeed: false
   end
 
-  uninstall quit:      ["app.blockerd", "com.local.dnsfilter"],
-            launchctl: ["app.blockerd.service", "com.local.dnsfilter.service"],
-            delete:    [
-              "/Library/LaunchDaemons/app.blockerd.service.plist",
-              "/Library/LaunchDaemons/com.local.dnsfilter.service.plist",
-            ]
+  uninstall quit:      "app.blockerd",
+            launchctl: "app.blockerd.service",
+            delete:    "/Library/LaunchDaemons/app.blockerd.service.plist"
 
   zap trash: [
     "~/Library/Preferences/app.blockerd.*",
-    "~/Library/Preferences/com.local.dnsfilter.*",
     "~/Library/Application Support/BlockerD",
-    "~/Library/Application Support/Blocker",
   ]
 
   caveats <<~EOS
